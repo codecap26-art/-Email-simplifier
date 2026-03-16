@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gmail Email Simplifier</title>
+  <style>
+    /* This file is kept for reference. The sidebar is injected directly by content.js */
+    body {
+      font-family: Inter, sans-serif;
+      background: #0f1117;
+      color: #f0f0f8;
+      margin: 0;
+      padding: 20px;
+    }
+    h2 { color: #6c63ff; }
+    p { color: #9ca3af; line-height: 1.7; }
+    code {
+      background: #1e2235;
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: 13px;
+      color: #8b85ff;
+    }
+    .step {
+      background: #1e2235;
+      border: 1px solid rgba(108, 99, 255, 0.2);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 10px 0;
+    }
+    .step-num {
+      font-size: 12px;
+      font-weight: 700;
+      color: #6c63ff;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 6px;
+    }
+  </style>
+</head>
+<body>
+  <h2>✦ Gmail Email Simplifier</h2>
+  <p>This extension injects a sidebar directly into Gmail. This page is just a reference — the actual UI runs inside Gmail.</p>
+
+  <div class="step">
+    <div class="step-num">Step 1 — Setup</div>
+    <p>Open <code>config.js</code> and replace your key with an actual Groq API key from <a href="https://console.groq.com/keys" target="_blank" style="color:#8b85ff">console.groq.com/keys</a>.</p>
+  </div>
+
+  <div class="step">
+    <div class="step-num">Step 2 — Load Extension</div>
+    <p>Go to <code>chrome://extensions</code>, enable Developer Mode, click "Load Unpacked", and select the <code>email sorter</code> folder.</p>
+  </div>
+
+  <div class="step">
+    <div class="step-num">Step 3 — Use</div>
+    <p>Open <a href="https://mail.google.com" target="_blank" style="color:#8b85ff">mail.google.com</a>, click any email, and the AI sidebar will appear on the right.</p>
+  </div>
+</body>
+</html>
